@@ -7,7 +7,7 @@ services:
     ports:
       - "4000:4000"
     networks:
-      - fullstack-net
+      - komodo_default
     restart: unless-stopped
   client:
     build: ./client
@@ -15,7 +15,7 @@ services:
     ports:
       - "5174:3000"
     networks:
-      - fullstack-net
+      - komodo_default
     depends_on:
       - server
     restart: unless-stopped

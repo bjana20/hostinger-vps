@@ -16,7 +16,7 @@ function App() {
 
   return (
     <>
-      <h1>Welcome to  Bj</h1>
+      <h1>Welcome to  ............</h1>
       <h2>data {message}</h2>
     </>
   );
